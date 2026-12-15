@@ -1,0 +1,9 @@
+Console.WriteLine("Hello, World!");
+
+Console.WriteLine("Hello" + " " + "cats!");
+
+Console.Write("Goodbye!");
+
+Console.WriteLine("Meow:\tConfirmed");
+
+Console.WriteLine(9001);
